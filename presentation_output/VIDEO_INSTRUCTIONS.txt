@@ -1,0 +1,35 @@
+
+HOW TO CREATE YOUR VIDEO:
+
+1. CONVERT SLIDES TO IMAGES:
+   - Open your PowerPoint: presentation_output\funnel_report_20250806.pptx
+   - Go to File > Export > Change File Type
+   - Select PNG Portable Network Graphics Format
+   - Click Save As and choose your folder
+   - Select "All Slides" when prompted
+
+2. YOUR VOICE FILES ARE READY:
+   - Slide 1: C:\Users\Asus\Documents\Visual Studio Code\ExcelAutomation\presentation_output\slide_1_voice.mp3
+   - Slide 2: C:\Users\Asus\Documents\Visual Studio Code\ExcelAutomation\presentation_output\slide_2_voice.mp3
+   - Slide 3: C:\Users\Asus\Documents\Visual Studio Code\ExcelAutomation\presentation_output\slide_3_voice.mp3
+   - Slide 4: C:\Users\Asus\Documents\Visual Studio Code\ExcelAutomation\presentation_output\slide_4_voice.mp3
+
+3. EASY VIDEO CREATION OPTIONS:
+
+   Option A - Use PowerPoint (Easiest):
+   - In PowerPoint, go to Slide Show > Record Slide Show
+   - Play each voice file while recording each slide
+   - Export as MP4 when done
+
+   Option B - Use Free Online Tools:
+   - Upload slide images to Canva, Loom, or similar
+   - Add voice files to each slide
+   - Export as video
+
+   Option C - Use Phone/Tablet:
+   - Use apps like InShot or iMovie
+   - Add slide images in order
+   - Add voice files to match each slide
+
+Your presentation is ready! Check the 'presentation_output' folder for all files.
+        
